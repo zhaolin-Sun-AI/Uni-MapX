@@ -1,0 +1,10 @@
+panel,seed,task,layout_id,reason
+astra,0,fill_egg_holder,0,unstable
+astra,0,imitate_sorting_sequence,4,unstable
+astra,0,make_kong,1,unstable
+astra,0,make_kong,3,unstable
+neon,0,fill_egg_holder,0,unstable
+neon,0,imitate_sorting_sequence,4,unstable
+neon,0,make_kong,1,unstable
+neon,0,make_kong,3,unstable
+neon,0,store_laptop_and_headphones_random,4,physx_abandoned

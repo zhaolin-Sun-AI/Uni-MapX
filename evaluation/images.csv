@@ -1,0 +1,13 @@
+id,step,origin,path
+astra/pack_objects_into_box/4,0,gateway_head_jpeg,examples/astra-pack_objects_into_box-4-start.jpg
+astra/pack_objects_into_box/4,942,decoded_head_video,examples/astra-pack_objects_into_box-4-end.jpg
+neon/pack_objects_into_box/4,1300,decoded_head_video,examples/neon-pack_objects_into_box-4-end.jpg
+astra/play_Xylophone/0,0,gateway_head_jpeg,examples/astra-play_Xylophone-0-start.jpg
+astra/play_Xylophone/0,500,decoded_head_video,examples/astra-play_Xylophone-0-end.jpg
+neon/play_Xylophone/0,267,decoded_head_video,examples/neon-play_Xylophone-0-end.jpg
+astra/fill_egg_holder/1,0,gateway_head_jpeg,examples/astra-fill_egg_holder-1-start.jpg
+astra/fill_egg_holder/1,492,decoded_head_video,examples/astra-fill_egg_holder-1-end.jpg
+neon/fill_egg_holder/1,618,decoded_head_video,examples/neon-fill_egg_holder-1-end.jpg
+astra/cover_blocks/0,0,gateway_head_jpeg,examples/astra-cover_blocks-0-start.jpg
+astra/cover_blocks/0,416,decoded_head_video,examples/astra-cover_blocks-0-end.jpg
+neon/cover_blocks/0,455,decoded_head_video,examples/neon-cover_blocks-0-end.jpg

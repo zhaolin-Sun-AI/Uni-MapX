@@ -1,0 +1,22 @@
+{
+  "success_rate": 0.3333333333333333,
+  "eval_time": 3,
+  "score": 33.333333333333336,
+  "details": {
+    "0": {
+      "layout_id": 1,
+      "success": true,
+      "score": 1.0
+    },
+    "1": {
+      "layout_id": 2,
+      "success": false,
+      "score": 0.0
+    },
+    "2": {
+      "layout_id": 3,
+      "success": false,
+      "score": 0.0
+    }
+  }
+}

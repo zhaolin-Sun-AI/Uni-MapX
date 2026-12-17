@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+.env
+.env.*
+*.log
+*.pem
+*.key
+*.pt
+*.pth
+*.mp4
+*.zip
+perception_logs/
+sessions/
+eval_result/
