@@ -21,7 +21,7 @@ Zhejiang University (ZJU), UniX AI, and Yale University
   </picture>
 </p>
 
-[**Paper · arXiv:2612.22483**](https://arxiv.org/abs/2612.22483) · [**Evaluation data**](evaluation/) · [**Episode scores**](evaluation/scored.csv) · [Raw evaluator files](evaluation/README.md#score-records) · [Results by task](evaluation/tasks.csv)
+[**Latest paper (PDF, Dec 17, 2026)**](paper.pdf) · [arXiv:2612.22483](https://arxiv.org/abs/2612.22483) · [**Evaluation data**](evaluation/) · [**Episode scores**](evaluation/scored.csv) · [Raw evaluator files](evaluation/README.md#score-records) · [Results by task](evaluation/tasks.csv)
 
 ## RoboDojo Agent results
 
