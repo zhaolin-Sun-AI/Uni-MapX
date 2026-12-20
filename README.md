@@ -21,7 +21,9 @@ Zhejiang University (ZJU), UniX AI, and Yale University
   </picture>
 </p>
 
-[**Latest paper (PDF, Dec 17, 2026)**](paper.pdf) · [arXiv:2612.22483](https://arxiv.org/abs/2612.22483) · [**Evaluation data**](evaluation/) · [**Episode scores**](evaluation/scored.csv) · [Raw evaluator files](evaluation/README.md#score-records) · [Results by task](evaluation/tasks.csv)
+[**Latest paper (PDF, Dec 17, 2026)**](paper.pdf) · [arXiv:2612.22483](https://arxiv.org/abs/2612.22483) · [**Download video**](https://raw.githubusercontent.com/zhaolin-Sun-AI/Uni-MapX/main/assets/Uni-MapX.mp4) · [**Evaluation data**](evaluation/) · [**Episode scores**](evaluation/scored.csv) · [Raw evaluator files](evaluation/README.md#score-records) · [Results by task](evaluation/tasks.csv)
+
+[![Watch the 35-second Uni-MapX demo with a rotating 3D point cloud and a robot folding a shirt](assets/demo.webp)](https://cdn.jsdelivr.net/gh/zhaolin-Sun-AI/Uni-MapX@main/assets/Uni-MapX.mp4)
 
 ## RoboDojo Agent results
 
