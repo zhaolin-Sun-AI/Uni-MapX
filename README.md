@@ -21,9 +21,13 @@ Zhejiang University (ZJU), UniX AI, and Yale University
   </picture>
 </p>
 
-[**Latest paper (PDF, Dec 17, 2026)**](paper.pdf) · [arXiv:2612.22483](https://arxiv.org/abs/2612.22483) · [**Download video**](https://raw.githubusercontent.com/zhaolin-Sun-AI/Uni-MapX/main/assets/Uni-MapX.mp4) · [**Evaluation data**](evaluation/) · [**Episode scores**](evaluation/scored.csv) · [Raw evaluator files](evaluation/README.md#score-records) · [Results by task](evaluation/tasks.csv)
+[**Latest paper (PDF, Dec 17, 2026)**](paper.pdf) · [arXiv:2612.22483](https://arxiv.org/abs/2612.22483) · [**RUA-Arena Track B #1 (`Uni-MapX-Arena`)**](https://github.com/zhaolin-Sun-AI/Uni-MapX-Arena) · [**Download video**](https://raw.githubusercontent.com/zhaolin-Sun-AI/Uni-MapX/main/assets/Uni-MapX.mp4) · [**Evaluation data**](evaluation/) · [**Episode scores**](evaluation/scored.csv) · [Raw evaluator files](evaluation/README.md#score-records) · [Results by task](evaluation/tasks.csv)
 
 [![Watch the 35-second Uni-MapX demo with a rotating 3D point cloud and a robot folding a shirt](assets/demo.webp)](https://cdn.jsdelivr.net/gh/zhaolin-Sun-AI/Uni-MapX@main/assets/Uni-MapX.mp4)
+
+## News
+
+- **[2026-12-28] RUA-Arena Track B #1 (Gemini 4 Neon):** Our official RUA-Arena adaptation, [**Uni-MapX-Arena**](https://github.com/zhaolin-Sun-AI/Uni-MapX-Arena) ([adapter PR #6](https://github.com/xwzhang221/RUA-Arena/pull/6), [audit issue #7](https://github.com/xwzhang221/RUA-Arena/issues/7)), became the first externally audited Track B submission on the [RUA-Arena Leaderboard](https://xwzhang221.github.io/RUA-Arena/#leaderboard), ranking **#1 on Gemini 4 Neon** with **62.2% OOD Macro SR** (+13.9 pp over the prior best baseline), **98.2% OOD retention**, and **41.0 OOD / 42.4 all-split AT-SR(600)** (>2× prior best) across all 30 task families (210/210 episodes).
 
 ## RoboDojo Agent results
 
